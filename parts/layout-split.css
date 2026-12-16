@@ -69,10 +69,10 @@
 .gh-root .gh-chip:last-child { border-right: none !important; margin-right: 0 !important; }
 .gh-root .gh-chip-value { font-size: 24px !important; font-weight: 600 !important; }
 
-/* actions: wide play button, round buttons in a row underneath */
-.gh-root .gh-actions { flex-wrap: wrap !important; row-gap: 14px !important; margin-top: 6px !important; }
-.gh-root .gh-actions > .gh-btn-play { flex: 1 0 100% !important; width: 100% !important; }
-.gh-root .gh-actions > .gh-btn-stream { margin-left: -50px !important; }
+/* actions: play button + round buttons in ONE row, like Game Glance itself –
+   controller navigation (left/right) follows this row, so it must not wrap */
+.gh-root .gh-actions { flex-wrap: nowrap !important; gap: 12px !important; margin-top: 6px !important; }
+.gh-root .gh-actions > .gh-btn-play { flex: 1 1 auto !important; width: auto !important; min-width: 0 !important; }
 
 /* store pill: small tag at the top of the panel */
 .gh-root .gh-source {

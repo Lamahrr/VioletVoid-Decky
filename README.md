@@ -19,7 +19,7 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 
 | | |
 |---|---|
-| ▬ **Bar home layout** | For the *Game Glance* plugin home screen: the game art gets the screen; right above your games sits **one slim glass bar across the full width** – title and stats on the left, play + round buttons on the right. The bar stays *above* the games, so the controller feels natural: up from the games = the bar |
+| ▬ **Bar home layout** | For the home screen of the *Game Glance* Decky plugin: the game art gets the screen; right above your games sits **one slim glass bar across the full width** – title and stats on the left, play + round buttons on the right. The bar stays *above* the games, so the controller feels natural: up from the games = the bar |
 | 💜 **Violet everywhere** | Toggles, sliders, progress bars, buttons, tabs, context menus and the controller focus ring – with a soft neon glow |
 | 🌌 **Void menus** | Dark violet Quick Access, Steam menu, settings, dialogs, footer and on-screen keyboard |
 | 🔤 **Outfit font** | Modern geometric font on the home screen (or everywhere) |
@@ -27,12 +27,22 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 
 ## 🚀 Install
 
+You need [Decky Loader](https://decky.xyz) with the **CSS Loader** plugin (from the Decky store).
+
 ```bash
 git clone https://github.com/Lamahrr/VioletVoid-Decky.git
 cd VioletVoid-Decky && ./install.sh
 ```
 
+…or download `VioletVoid-Decky.zip` from the [latest release](https://github.com/Lamahrr/VioletVoid-Decky/releases/latest) and unzip it into `~/homebrew/themes/` (it contains the `VioletVoid` folder).
+
 Then in Gaming Mode: **… › Decky › CSS Loader** › reload themes › switch **VioletVoid** on.
+
+> The theme folder has to be called `VioletVoid` (fonts and wallpapers are loaded from there) – `install.sh` and the zip take care of that, so don't clone the repo straight into `~/homebrew/themes/`.
+
+**Update:** `git pull && ./install.sh` – your CSS Loader settings (on/off and options) are kept. Then reload themes in CSS Loader.
+
+**Uninstall:** switch the theme off in CSS Loader, then `rm -rf ~/homebrew/themes/VioletVoid`.
 
 ## ⚙️ Options (in CSS Loader)
 

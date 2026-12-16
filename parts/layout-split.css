@@ -45,6 +45,13 @@
 .gh-root .gh-eyebrow { order: -1 !important; margin-bottom: -6px !important; }
 .gh-root .gh-title-slot { height: auto !important; }
 .gh-root .gh-title { font-size: 48px !important; }
+/* game logos: Game Glance sizes them for its wide layout – keep them inside the panel */
+.gh-root .gh-title-slot .gh-logo {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 130px !important;
+}
 
 /* stats: no boxes, a clean row of numbers with thin dividers */
 .gh-root .gh-chips { height: auto !important; gap: 0 !important; margin-top: 4px !important; }

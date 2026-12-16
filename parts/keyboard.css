@@ -7,9 +7,21 @@
   background: var(--vv-surface) !important;
   color: var(--vv-text) !important;
 }
-.virtualkeyboard_KeyboardKey_2KhPX.virtualkeyboard_Touched_3UFQq,
+.virtualkeyboard_KeyboardKey_2KhPX {
+  transition: background .12s, box-shadow .12s, transform .12s;
+}
+/* key the controller is on */
+.virtualkeyboard_KeyboardKey_2KhPX.virtualkeyboard_Focused_21EoN,
 .virtualkeyboard_KeyboardKey_2KhPX.gpfocus {
-  background: var(--vv-accent) !important;
+  background: linear-gradient(135deg, var(--vv-accent), var(--vv-accent-2)) !important;
   color: #fff !important;
-  box-shadow: var(--vv-shadow);
+  box-shadow: 0 0 0 2px var(--vv-accent-hi), 0 0 var(--vv-glow) var(--vv-accent) !important;
+  transform: scale(1.04);
+  z-index: 1;
+}
+/* key being pressed / touched */
+.virtualkeyboard_KeyboardKey_2KhPX.virtualkeyboard_Touched_3UFQq {
+  background: var(--vv-accent-hi) !important;
+  color: var(--vv-bg) !important;
+  transform: scale(.97);
 }

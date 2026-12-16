@@ -19,7 +19,7 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 
 | | |
 |---|---|
-| 🎭 **Stage home layout** | For the *Game Glance* plugin home screen: the game art up top like a stage; right above your games the title/logo, a clean stats line and the play + round buttons in one row (anchored, so they never move); recent games across the full width. Buttons stay *above* the games, so the controller feels natural: up from the games = buttons |
+| ▬ **Bar home layout** | For the *Game Glance* plugin home screen: the game art gets the screen; right above your games sits **one slim glass bar across the full width** – title and stats on the left, play + round buttons on the right. The bar stays *above* the games, so the controller feels natural: up from the games = the bar |
 | 💜 **Violet everywhere** | Toggles, sliders, progress bars, buttons, tabs, context menus and the controller focus ring – with a soft neon glow |
 | 🌌 **Void menus** | Dark violet Quick Access, Steam menu, settings, dialogs, footer and on-screen keyboard |
 | 🔤 **Outfit font** | Modern geometric font on the home screen (or everywhere) |
@@ -37,7 +37,7 @@ Then in Gaming Mode: **… › Decky › CSS Loader** › reload themes › swit
 ## ⚙️ Options (in CSS Loader)
 
 - **Game Glance Home** – *VioletVoid*, *Game Art Colors* (keeps the color Game Glance picks from each game's art) or *Off*
-- **Home Layout** – *Stage* or *Classic* (Game Glance's own layout, VioletVoid look)
+- **Home Layout** – *Bar* or *Classic* (Game Glance's own layout, VioletVoid look)
 - **Font** – Outfit on the home screen, Outfit everywhere, or Steam's font
 - **Accent** – Violet, Neon Pink, Lavender, Deep Purple or your own color
 - **Neon Glow** – off / soft / strong

@@ -1,0 +1,40 @@
+/* VioletVoid — "Bar" layout for the Game Glance home screen.
+   The game art gets the screen. Right above your games: one slim glass bar across
+   the full width – title and stats on the left, play + round buttons on the right.
+   Buttons stay ABOVE the games and in one row, like in Game Glance itself, so the
+   controller feels natural: up from the games = the bar. */
+.gh-root .gh-title-block {
+  left: var(--gh-row, 44px) !important; right: var(--gh-row, 44px) !important; width: auto !important;
+  top: auto !important; bottom: 264px !important;
+  flex-direction: row !important; align-items: center !important;
+  gap: 26px !important;
+  padding: 10px 10px 10px 26px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, rgba(17, 12, 26, .62), rgba(17, 12, 26, .4)) !important;
+  border: 1px solid color-mix(in srgb, var(--vv-accent) 26%, rgba(255, 255, 255, .06)) !important;
+  backdrop-filter: blur(22px) saturate(1.4) !important;
+  box-shadow: 0 18px 50px -24px rgba(0, 0, 0, .8) !important;
+}
+/* "last played" floats as a tiny label above the bar */
+.gh-root .gh-eyebrow { position: absolute !important; left: 28px !important; top: -26px !important; width: auto !important; }
+.gh-root .gh-title-slot { height: auto !important; flex: 0 1 auto !important; min-width: 0 !important; max-width: 380px !important; }
+.gh-root .gh-title { font-size: 28px !important; -webkit-line-clamp: 1 !important; margin: 0 !important; padding: 0 !important; }
+.gh-root .gh-title-slot .gh-logo { width: auto !important; height: auto !important; max-width: 300px !important; max-height: 50px !important; }
+.gh-root .gh-chips { height: auto !important; gap: 0 !important; flex: 0 0 auto !important; }
+.gh-root .gh-chip {
+  background: none !important; border: none !important; box-shadow: none !important; backdrop-filter: none !important;
+  min-width: 0 !important; padding: 0 20px !important; border-radius: 0 !important; gap: 2px !important;
+  border-left: 1px solid color-mix(in srgb, var(--vv-accent) 35%, transparent) !important;
+}
+.gh-root .gh-chip-value { font-size: 18px !important; font-weight: 600 !important; }
+.gh-root .gh-actions { margin-left: auto !important; flex: 0 0 auto !important; width: auto !important; }
+.gh-root .gh-btn { height: 50px !important; }
+.gh-root .gh-btn-circle { width: 50px !important; flex-basis: 50px !important; }
+.gh-root .gh-btn-play { width: 220px !important; flex-basis: 220px !important; }
+.gh-root .gh-source { top: calc(70px - var(--gh-top)) !important; }
+.gh-root .gh-sheet-toggle { opacity: 0 !important; }
+.gh-root .gh-scrim-page {
+  background:
+    linear-gradient(180deg, rgba(10, 7, 16, .5) 0px, rgba(10, 7, 16, 0) 90px),
+    linear-gradient(180deg, rgba(10, 7, 16, 0) 50%, rgba(10, 7, 16, .75) 100%) !important;
+}

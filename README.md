@@ -1,0 +1,44 @@
+# VioletVoid for Decky
+
+A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
+[Decky Loader](https://decky.xyz) + **CSS Loader** – purple & black, made to match the
+[VioletVoid KDE Plasma theme](https://github.com/Lamahrr/VioletVoid).
+
+## ✨ What it does
+
+| | |
+|---|---|
+| 🪟 **Split home layout** | For the *Game Glance* plugin home screen: a frosted glass panel on the left with the game's title, a clean stats row, a wide play button and round actions underneath – anchored at the bottom, so the buttons never move. The game art stays free on the right, recent games run along the bottom |
+| 💜 **Violet everywhere** | Toggles, sliders, progress bars, buttons, tabs, context menus and the controller focus ring – with a soft neon glow |
+| 🌌 **Void menus** | Dark violet Quick Access, Steam menu, settings, dialogs, footer and on-screen keyboard |
+| 🔤 **Outfit font** | Modern geometric font on the home screen (or everywhere) |
+| 🌙 **Backgrounds** | Void gradient or the VioletVoid wallpapers (Neon Night, Flow, Retro) – with Game Glance they show behind games without artwork |
+
+## 🚀 Install
+
+```bash
+git clone https://github.com/Lamahrr/VioletVoid-Decky.git
+cd VioletVoid-Decky && ./install.sh
+```
+
+Then in Gaming Mode: **… › Decky › CSS Loader** › reload themes › switch **VioletVoid** on.
+
+## ⚙️ Options (in CSS Loader)
+
+- **Game Glance Home** – *VioletVoid*, *Game Art Colors* (keeps the color Game Glance picks from each game's art) or *Off*
+- **Home Layout** – *Split* (glass panel) or *Classic* (Game Glance's own layout, VioletVoid look)
+- **Font** – Outfit on the home screen, Outfit everywhere, or Steam's font
+- **Accent** – Violet, Neon Pink, Lavender, Deep Purple or your own color
+- **Neon Glow** – off / soft / strong
+- **Void Menus**, **Keyboard** – on / off
+- **Home Background** – void gradient, Neon Night, Flow, Retro or off
+
+Game Glance is optional – without it you still get the colors, menus, keyboard and background.
+
+## 📄 License
+
+Code (CSS, scripts): GPL-2.0-or-later – see `LICENSE`. Wallpapers: CC BY-SA 4.0. Outfit font: SIL OFL 1.1.
+See `LICENSE-ASSETS.md`.
+
+---
+<sub>built with help from Claude</sub>

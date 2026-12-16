@@ -1,0 +1,212 @@
+{
+  "name": "VioletVoid",
+  "author": "lamahr",
+  "version": "v1.2",
+  "description": "Purple & black, clean and modern \u2013 matches the VioletVoid KDE theme. Restyles Steam (toggles, sliders, buttons, focus glow, void menus, keyboard) and the Game Glance home screen (frosted glass, violet glow, Outfit font).",
+  "target": "System-Wide",
+  "manifest_version": 6,
+  "inject": {
+    "shared.css": [
+      "SP",
+      "QuickAccess",
+      "MainMenu"
+    ]
+  },
+  "patches": {
+    "Game Glance Home": {
+      "type": "dropdown",
+      "default": "VioletVoid",
+      "values": {
+        "VioletVoid": {
+          "parts/glance.css": [
+            "SP"
+          ],
+          "parts/glance-accent.css": [
+            "SP"
+          ]
+        },
+        "Game Art Colors": {
+          "parts/glance.css": [
+            "SP"
+          ],
+          "parts/glance-art.css": [
+            "SP"
+          ]
+        },
+        "Off": {}
+      }
+    },
+    "Home Layout": {
+      "type": "dropdown",
+      "default": "Split",
+      "values": {
+        "Split": {
+          "parts/layout-split.css": [
+            "SP"
+          ]
+        },
+        "Classic": {}
+      }
+    },
+    "Font": {
+      "type": "dropdown",
+      "default": "Outfit (home)",
+      "values": {
+        "Outfit (home)": {
+          "parts/font.css": [
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "Outfit (everywhere)": {
+          "parts/font.css": [
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ],
+          "parts/font-everywhere.css": [
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "Steam": {}
+      }
+    },
+    "Accent": {
+      "type": "dropdown",
+      "default": "Violet",
+      "values": {
+        "Violet": {},
+        "Neon Pink": {
+          "--vv-accent": [
+            "#e879f9",
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "Lavender": {
+          "--vv-accent": [
+            "#c4b5fd",
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "Deep Purple": {
+          "--vv-accent": [
+            "#7c3aed",
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "Custom": {}
+      },
+      "components": [
+        {
+          "name": "Custom Accent",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#a855f7",
+          "css_variable": "vv-accent",
+          "tabs": [
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        }
+      ]
+    },
+    "Neon Glow": {
+      "type": "dropdown",
+      "default": "Soft",
+      "values": {
+        "Off": {
+          "--vv-glow": [
+            "0px",
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "Soft": {},
+        "Strong": {
+          "--vv-glow": [
+            "22px",
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        }
+      }
+    },
+    "Void Menus": {
+      "type": "checkbox",
+      "default": "Yes",
+      "values": {
+        "Yes": {
+          "parts/menus.css": [
+            "SP",
+            "QuickAccess",
+            "MainMenu"
+          ]
+        },
+        "No": {}
+      }
+    },
+    "Home Background": {
+      "type": "dropdown",
+      "default": "Void Gradient",
+      "values": {
+        "Off": {},
+        "Void Gradient": {
+          "parts/home-gradient.css": [
+            "SP"
+          ]
+        },
+        "Neon Night": {
+          "parts/home-wallpaper.css": [
+            "SP"
+          ],
+          "--vv-wallpaper": [
+            "url(\"/themes_custom/VioletVoid/images/neonnight.jpg\")",
+            "SP"
+          ]
+        },
+        "Flow": {
+          "parts/home-wallpaper.css": [
+            "SP"
+          ],
+          "--vv-wallpaper": [
+            "url(\"/themes_custom/VioletVoid/images/flow.jpg\")",
+            "SP"
+          ]
+        },
+        "Retro": {
+          "parts/home-wallpaper.css": [
+            "SP"
+          ],
+          "--vv-wallpaper": [
+            "url(\"/themes_custom/VioletVoid/images/retro.jpg\")",
+            "SP"
+          ]
+        }
+      }
+    },
+    "Keyboard": {
+      "type": "checkbox",
+      "default": "Yes",
+      "values": {
+        "Yes": {
+          "parts/keyboard.css": [
+            "SP"
+          ]
+        },
+        "No": {}
+      }
+    }
+  }
+}

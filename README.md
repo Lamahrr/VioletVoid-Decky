@@ -15,6 +15,10 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 
 <sub>Screenshots show fictional games – covers made for this README.</sub>
 
+> [!NOTE]
+> The **home screen layout** shown above styles the **[Game Glance](https://github.com/michpalm/game-glance)** Decky plugin – install it from the Decky store too.
+> Without it you still get the colors, menus, focus glow, font, keyboard and background.
+
 > [!TIP]
 > **🌌 Get the FULL EXPERIENCE – use both!**
 > VioletVoid comes in two parts, because they run in two different places:
@@ -65,7 +69,7 @@ Then in Gaming Mode: **… › Decky › CSS Loader** › reload themes › swit
 - **Void Menus**, **Keyboard** – on / off
 - **Home Background** – void gradient, Neon Night, Flow, Retro or off
 
-Game Glance is optional – without it you still get the colors, menus, keyboard and background.
+[Game Glance](https://github.com/michpalm/game-glance) is optional – without it you still get the colors, menus, keyboard and background.
 
 ## 📄 License
 

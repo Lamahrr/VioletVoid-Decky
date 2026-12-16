@@ -1,7 +1,7 @@
 {
     "name": "VioletVoid",
     "author": "lamahr",
-    "version": "v1.0",
+    "version": "v1.0.1",
     "description": "Purple & black, clean and modern – matches the VioletVoid KDE theme. Restyles Steam (toggles, sliders, buttons, focus glow, void menus, keyboard). The slim glass home bar layout needs the Game Glance Decky plugin; everything else works without it.",
     "target": "System-Wide",
     "manifest_version": 6,

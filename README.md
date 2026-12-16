@@ -4,6 +4,17 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 [Decky Loader](https://decky.xyz) + **CSS Loader** – purple & black, made to match the
 [VioletVoid KDE Plasma theme](https://github.com/Lamahrr/VioletVoid).
 
+> [!TIP]
+> **🌌 Get the FULL EXPERIENCE – use both!**
+> VioletVoid comes in two parts, because they run in two different places:
+>
+> | | Repo | For |
+> |---|---|---|
+> | 🖥️ | **[VioletVoid](https://github.com/Lamahrr/VioletVoid)** | the **desktop** (KDE Plasma 6): colors, animated wallpaper, widgets, cursor, splash, terminal, browser |
+> | 🎮 | **VioletVoid for Decky** *(you are here)* | **Gaming Mode / Big Picture** via Decky Loader + CSS Loader |
+>
+> Each works on its own – but with both, your whole Bazzite / SteamOS machine looks like one piece, from the desktop to the couch.
+
 ## ✨ What it does
 
 | | |

@@ -1,7 +1,7 @@
 /* VioletVoid — "Stage" layout for the Game Glance home screen.
    Top: the game art, free like a stage. Above the row, anchored at the bottom:
    label, title/logo, a clean stats line and the buttons in one row.
-   Bottom: recent games on a frosted glass dock across the full width.
+   Bottom: recent games across the full width.
    The vertical order stays the same as in Game Glance (buttons above the
    games), so the controller works as expected: up from the games = buttons. */
 
@@ -38,25 +38,7 @@
 .gh-root .gh-chip:last-child { border-right: none !important; margin-right: 0 !important; }
 .gh-root .gh-chip-value { font-size: 24px !important; font-weight: 600 !important; }
 
-/* ---------- glass dock behind the recent games ---------- */
-.gh-root .gh-recents::before {
-  content: "";
-  position: absolute;
-  left: calc(-1 * var(--gh-row, 44px) - 40px);
-  right: -40px;
-  top: -18px;
-  bottom: -22px;
-  z-index: -1;
-  pointer-events: none;
-  background: linear-gradient(180deg, rgba(30, 21, 43, .42) 0%, rgba(10, 7, 16, .7) 100%);
-  border-top: 1px solid color-mix(in srgb, var(--vv-accent) 30%, rgba(255, 255, 255, .06));
-  box-shadow: 0 -20px 60px -30px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .05);
-  backdrop-filter: blur(26px) saturate(1.5);
-  transition: opacity 300ms ease;
-}
-.gh-root .gh-page-up .gh-recents::before { opacity: 0; }
-
-/* softer art darkening: the art is the stage, the dock carries the contrast */
+/* softer art darkening: the art is the stage, darker towards the games */
 .gh-root .gh-scrim-page {
   background:
     linear-gradient(180deg, rgba(10, 7, 16, .5) 0px, rgba(10, 7, 16, 0) 90px),

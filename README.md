@@ -19,7 +19,7 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 
 | | |
 |---|---|
-| 🎭 **Stage home layout** | For the *Game Glance* plugin home screen: the game art up top like a stage; right above your games the title/logo, a clean stats line and the play + round buttons in one row (anchored, so they never move); recent games on a frosted glass dock across the full width. Buttons stay *above* the games, so the controller feels natural: up from the games = buttons |
+| 🎭 **Stage home layout** | For the *Game Glance* plugin home screen: the game art up top like a stage; right above your games the title/logo, a clean stats line and the play + round buttons in one row (anchored, so they never move); recent games across the full width. Buttons stay *above* the games, so the controller feels natural: up from the games = buttons |
 | 💜 **Violet everywhere** | Toggles, sliders, progress bars, buttons, tabs, context menus and the controller focus ring – with a soft neon glow |
 | 🌌 **Void menus** | Dark violet Quick Access, Steam menu, settings, dialogs, footer and on-screen keyboard |
 | 🔤 **Outfit font** | Modern geometric font on the home screen (or everywhere) |

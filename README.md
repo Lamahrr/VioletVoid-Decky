@@ -4,6 +4,17 @@ A clean, minimal and modern **Steam Gaming Mode / Big Picture** theme for
 [Decky Loader](https://decky.xyz) + **CSS Loader** – purple & black, made to match the
 [VioletVoid KDE Plasma theme](https://github.com/Lamahrr/VioletVoid).
 
+![Bar layout](screenshots/bar.jpg)
+
+<table>
+<tr>
+<td><img src="screenshots/bar-neon-pink.jpg"><br><sub><b>Neon Pink</b> accent · Retro background</sub></td>
+<td><img src="screenshots/classic.jpg"><br><sub><b>Classic</b> layout · Flow background</sub></td>
+</tr>
+</table>
+
+<sub>Screenshots show fictional games – covers made for this README.</sub>
+
 > [!TIP]
 > **🌌 Get the FULL EXPERIENCE – use both!**
 > VioletVoid comes in two parts, because they run in two different places:
